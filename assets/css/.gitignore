@@ -1,0 +1,33 @@
+# Database credentials
+config.php
+db.php
+.env
+app/config/database.php
+
+# Uploaded documents / backups (private data)
+uploads/
+storage/
+documents/
+files/
+backups/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.zip
+*.sql
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+error_log
